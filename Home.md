@@ -1,1 +1,5 @@
 Welcome to the all-human-accessible-website wiki!
+
+* [Analyseren](https://github.com/Annevd/all-human-accessible-website/wiki/Analyseren)
+* [Ontwerpen](https://github.com/Annevd/all-human-accessible-website/wiki/Ontwerpen)
+* [Bouwen](https://github.com/Annevd/all-human-accessible-website/wiki/Bouwen)
