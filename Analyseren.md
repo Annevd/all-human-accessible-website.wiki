@@ -17,7 +17,7 @@ We hebben elkaars feedback doorgenomen en uitgewisseld en besproken hoe we verde
 
 * Background and foreground colors do not have a sufficient contrast ratio.
 * Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).
-* List items (<li>) are not contained within <ul>, <ol> or <menu> parent elements.
+* List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.
 
 Voor deze problemen heb ik ook weer issues aangemaakt om mee te nemen in mijn nieuwe versie.
 
