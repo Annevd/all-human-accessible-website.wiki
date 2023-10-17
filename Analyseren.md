@@ -21,3 +21,23 @@ We hebben elkaars feedback doorgenomen en uitgewisseld en besproken hoe we verde
 
 Voor deze problemen heb ik ook weer issues aangemaakt om mee te nemen in mijn nieuwe versie.
 
+## Handmatige tests
+
+**Keyboard:**
+
+Bij het tabben door mijn website ondervind ik al gelijk een aantal problemen. Ten eerste kan je niet focussen op de button om de navigatie uit te klappen. Daarnaast als je door de linkjes in de navigatie heen tabt in de ingeklapte state verdwijnt de tekst en kan je niet meer zien waar je op focust.
+Eenmaal op de `<main>` aangekomen werkt het tabben overigens wel goed. Je kan focussen op elke button. Ook als je op de infoknop klikt en je bij het popup venster komt, kan je met tab focussen op het kruisje om deze weer weg te klikken en om door te gaan waar je gebleven was.
+
+**Screenreader:**
+
+Bij de screenreader test ging het meeste wel goed. Het ging eerst langs alle koppelingen in de navigatie en daarna naar de '<main>'. Bij de zoekbalk word er "zoeken, bewerken" gezegd, het lijkt mij duidelijk dat je hier iets kan opzoeken en dat het niet vereist is. Daarna leest de verteller de filter knoppen voor als "knop, afgelopen week". Vervolgens leest het de alt tekst voor van de boekfoto die in dit geval "boek-cover" heet om duidelijk te maken dat er een foto van het boek staat. Dan leest het de titel voor, de auteur en tot slot de koppeling van de infoknop. Dit doet de verteller voor elk boek die er staat.
+
+Iets wat beter kon bij de aanbevolen activiteiten zijn de alt teksten van de foto's. Ik heb bevonden dat deze eigenlijk helemaal niet nodig zijn en dat ik ze beter leeg kan laten omdat de foto's er alleen voor de sier staan.
+
+**Interactive elements:**
+
+Alle knoppen en links hebben een hover om duidelijk te maken dat het klikbaar is.
+
+**Headings & Landmarks:**
+
+De pagina heeft een goede semantische HTML structuur. Er wordt maar één keer gebruik gemaakt van een `<h1>` element en de overige headings zoals `<h2>` en `<h3>` staan op de goede volgorde. Ook heeft deze website een `<nav>`, een `<main>`, `<section>`s en `<articles>`.
