@@ -1,7 +1,8 @@
+### 16 oktober 2023
+
 In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren en formuleer je een aantal uitgangspunten waar je ontwerp aan moet voldoen.
 In de vorige sprint heb ik een opdracht voor een opdrachtgever ontworpen en gemaakt. Na 3 weken heb ik tijdens de sprint-review mijn opdracht laten zien en feedback gekregen. Deze sprint ga ik verder met de opdracht en de feedback verwerken. Ook ligt de focus dit keer op toegankelijkheid en ga ik daar ook extra op letten.
 
-### 16 oktober 2023
 ## Sprint review bespreken
 
 Om te beginnen hebben wij als groep met iedereen van OBA de sprint review van donderdag 12 oktober besproken.
