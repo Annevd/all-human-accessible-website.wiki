@@ -30,7 +30,7 @@ Eenmaal op de `<main>` aangekomen werkt het tabben overigens wel goed. Je kan fo
 
 **Screenreader:**
 
-Bij de screenreader test ging het meeste wel goed. Het ging eerst langs alle koppelingen in de navigatie en daarna naar de '<main>'. Bij de zoekbalk word er "zoeken, bewerken" gezegd, het lijkt mij duidelijk dat je hier iets kan opzoeken en dat het niet vereist is. Daarna leest de verteller de filter knoppen voor als "knop, afgelopen week". Vervolgens leest het de alt tekst voor van de boekfoto die in dit geval "boek-cover" heet om duidelijk te maken dat er een foto van het boek staat. Dan leest het de titel voor, de auteur en tot slot de koppeling van de infoknop. Dit doet de verteller voor elk boek die er staat.
+Bij de screenreader test ging het meeste wel goed. Het ging eerst langs alle koppelingen in de navigatie en daarna naar de `<main>` . Bij de zoekbalk word er "zoeken, bewerken" gezegd, het lijkt mij duidelijk dat je hier iets kan opzoeken en dat het niet vereist is. Daarna leest de verteller de filter knoppen voor als "knop, afgelopen week". Vervolgens leest het de alt tekst voor van de boekfoto die in dit geval "boek-cover" heet om duidelijk te maken dat er een foto van het boek staat. Dan leest het de titel voor, de auteur en tot slot de koppeling van de infoknop. Dit doet de verteller voor elk boek die er staat.
 
 Iets wat beter kon bij de aanbevolen activiteiten zijn de alt teksten van de foto's. Ik heb bevonden dat deze eigenlijk helemaal niet nodig zijn en dat ik ze beter leeg kan laten omdat de foto's er alleen voor de sier staan.
 
