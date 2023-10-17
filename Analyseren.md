@@ -41,3 +41,5 @@ Alle knoppen en links hebben een hover om duidelijk te maken dat het klikbaar is
 **Headings & Landmarks:**
 
 De pagina heeft een goede semantische HTML structuur. Er wordt maar één keer gebruik gemaakt van een `<h1>` element en de overige headings zoals `<h2>` en `<h3>` staan op de goede volgorde. Ook heeft deze website een `<nav>`, een `<main>`, `<section>`s en `<articles>`.
+
+Ook voor deze tests heb ik de nodige issues aangemaakt.
