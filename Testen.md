@@ -17,7 +17,7 @@ Bijvoorbeeld als je de popup vensters opent, begint de screenreader eerst met le
 
 ## Issues
 
-Ik heb een groot deel van de geclosed met een comment erbij.
+Ik heb een groot deel van de [issues](https://github.com/Annevd/all-human-accessible-website/issues?q=is%3Aissue+is%3Aclosed) geclosed met een comment erbij.
 
 ![Schermafbeelding 2023-10-19 142026](https://github.com/Annevd/all-human-accessible-website/assets/144004647/f1be2a9e-841d-464c-a872-c4bc696b7632)
 
