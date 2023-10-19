@@ -1,5 +1,4 @@
 # Conventies
-### 📆 19 oktober 2023
 
 Ik werk aan de hand van 5 gekozen code conventions uit [deze bron](https://google.github.io/styleguide/htmlcssguide.html). Daarnaast gebruik ik standaard een indentation van één tab.
 
