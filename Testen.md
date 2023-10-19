@@ -14,3 +14,7 @@ Bij het tabben door de navigatie verdwijnt de tekst omdat de content buiten de s
 
 Ook met een screenreader loopt nog niet alles soepel.
 Bijvoorbeeld als je de popup vensters opent, begint de screenreader eerst met lezen door de navigatie heen, voordat het de tekst in het popup venster voorleest. Ook leest het de kopjes (h2, h3) eerder voor dan de koppeling van het boek waardoor je naar de boekpagina komt.
+
+## Issues
+
+Ik heb een groot deel van de issues geclosed met een comment erbij.
