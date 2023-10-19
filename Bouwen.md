@@ -57,3 +57,17 @@ Op een klein scherm kan je door deze 3 boeken horizontaal scrollen zodat het pop
 ![Schermafbeelding 2023-10-19 091931](https://github.com/Annevd/all-human-accessible-website/assets/144004647/54e5c200-e3e2-4f4b-aaa0-bd799e963948)
 
 Daarnaast kan je nu op de boekcover klikken om doorgeleid te worden naar de pagina om het boek weer uit te lenen. Dit heb ik gedaan door om de `<img>` een `<a>` element te zetten: `<a href="oba.nl"><img src="" alt=""></a>`.
+
+### 📆 19 oktober 2023
+
+Vandaag heb ik het contrast probleem voor de knoppen en tekst opgelost door het rood en de tekst kleur donkerder te maken.
+Ook heb ik een popup venster gemaakt voor als je op de auteur klikt. Dit heb ik op de exact zelfde manier gedaan als het popup venster van de infoknop. Daarnaast heb ik deze link van de auteur en de boeken op de boekenlijst ook een hover gegeven.
+```CSS
+.book img:hover {
+    translate: 0 -0.5rem;
+}
+
+.book a p:hover {
+    text-decoration: underline;
+}
+```
