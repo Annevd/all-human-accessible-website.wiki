@@ -16,10 +16,10 @@ box-shadow: 3px 3px 2px rgb(187, 187, 187);
 ```
 ![Schermafbeelding 2023-10-18 175810](https://github.com/Annevd/all-human-accessible-website/assets/144004647/179ad748-0e7e-49a3-a602-282a332d8a66)
 
+Bij het popup venster als je op de infoknop klikt staan er nu ook 3 aanbevolen boeken eronder. Deze heb ik in hetzelfde popup element gezet en met `flex` naast elkaar gezet.
+Op een klein scherm kan je door deze 3 boeken horizontaal scrollen zodat het popup venster niet de hele pagina in beslag neemt. Dit heb ik gedaan met `overflow: scroll;`.
 
+![Schermafbeelding 2023-10-19 091911](https://github.com/Annevd/all-human-accessible-website/assets/144004647/237314c7-1c3c-4c60-afcc-db5c9d02d39c)
+![Schermafbeelding 2023-10-19 091931](https://github.com/Annevd/all-human-accessible-website/assets/144004647/54e5c200-e3e2-4f4b-aaa0-bd799e963948)
 
-
-- nieuw popup venster
-- je kan op boeken klikken
-- infoknop heeft box-shadow
-- naamgeving aanbevolen activiteiten veranderd
+Daarnaast kan je nu op de boekcover klikken om doorgeleid te worden naar de pagina om het boek weer uit te lenen. Dit heb ik gedaan door om de `<img>` een `<a>` element te zetten: `<a href="oba.nl"><img src="" alt=""></a>`.
