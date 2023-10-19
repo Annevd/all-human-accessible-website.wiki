@@ -1,0 +1,4 @@
+lighthouse test
+html validator
+tabben
+screenreader
