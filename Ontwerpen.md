@@ -1,4 +1,4 @@
-### 17 oktober 2023
+### 📆 17 oktober 2023
 ## Nieuwe schetsen
 
 Aan de hand van de feedback en toegankelijkheid tests heb ik twee nieuwe schetsen gemaakt die mij helpen de veranderingen te visualiseren. 
