@@ -71,3 +71,86 @@ Ook heb ik een popup venster gemaakt voor als je op de auteur klikt. Dit heb ik 
     text-decoration: underline;
 }
 ```
+
+### 📆 24 oktober 2023
+
+Nadat bleek dat de gekregen navigatie van mijn pagina niet goed toegankelijk was, ben ik vandaag begonnen met het proberen om er zelf een te maken.
+Ik heb gekozen voor een dropdown menu omdat deze ook op mobiel een stuk toegankelijker is. Dit heb ik gedaan door alle links en functionaliteiten zoals de zoekbalk en dark mode in de html te zetten en deze vervolgens te stylen met CSS en met JavaScript functioneel maken.
+
+HTML:
+```HTML
+<header>
+        <nav>
+            <div class="dropdown">
+                <button onclick="myFunction()" class='dropbtn bx bx-menu' role="navigation"></button>
+                <div id="myDropdown" class="dropdown-content">
+
+                    <form class="search">
+                        <i class='bx bx-search icon'></i>
+                        <input type="text" placeholder="Zoek...">
+                    </form>
+
+                    <a href="#"><i class='bx bx-home'></i>Welkom</a>
+                    <a href="#"><i class='bx bx-list-ul'></i>Leeslijst</a>
+                    <a href="#"><i class='bx bx-bar-chart-alt-2'></i>Uitleningen en verlengen</a>
+                    <a href="#"><i class='bx bx-bell'></i>Uitleengeschiedenis</a>
+                    <a href="#"><i class='bx bx-pie-chart-alt'></i>Betaalgeschiedenis</a>
+                    <a href="#"><i class='bx bx-heart'></i>Reserveringen</a>
+                    <a href="#"><i class='bx bx-wallet'></i>Desposito's</a>
+                    <a href="#"><i class='bx bx-wallet'></i>Tellerstand abonnementen</a>
+
+                    <div class="bottom-content">
+                        <a href="#"><i class='bx bx-log-out'></i>Uitloggen</a>
+                        <div class="mode">
+                            <div class="sun-moon">
+                                <i class='bx bx-moon icon moon'></i>
+                                <i class='bx bx-sun icon sun'></i>
+                            </div>
+                            <p class="mode-text text">Dark mode</p>
+        
+                            <div class="toggle-switch">
+                                <p class="switch"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="person">
+                <div class="img-text">
+                    <p>Anne van Dijk</p>
+                    <p> 5 jaar lid</p>
+                </div>
+                <img src="./images/foto-anne.jpg" alt="">
+            </div>
+        </nav>
+    </header>
+```
+De belangrijkste CSS:
+```CSS
+ 
+  /* The container <div> - needed to position the dropdown content */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+  
+  /* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    min-width: 160px;
+    width: 100vw;
+    background-color: white;
+    z-index: 1;
+    /* height: 100vh; */
+    /*overflow: auto; */
+    font-size: 1rem;
+}
+
+  /* Show the dropdown menu (use JS to add this class to the .dropdown-content container when the user clicks on the dropdown button) */
+.show {
+    display:block;
+}
+```
+
