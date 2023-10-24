@@ -15,9 +15,30 @@ Bij het tabben door de navigatie verdwijnt de tekst omdat de content buiten de s
 Ook met een screenreader loopt nog niet alles soepel.
 Bijvoorbeeld als je de popup vensters opent, begint de screenreader eerst met lezen door de navigatie heen, voordat het de tekst in het popup venster voorleest. Ook leest het de kopjes (h2, h3) eerder voor dan de koppeling van het boek waardoor je naar de boekpagina komt.
 
+### 🗓️ 24 oktober 2023
+
+Na het maken van een nieuwe navigatie ben ik weer opnieuw toegankelijkheidstests gaan doen. De lighthouse test geeft weer 100% aan. Over het algemeen gingen de handmatige tests niet super slecht, maar er zijn nog een aantal problemen.
+
+**Problemen:**
+
+* Als je op de zoekbalk binnen het menu klikt, sluit het menu. Hetzelfde voor de dark mode knop.
+
+**Screenreader test:**
+* Op automatische modus leest het niet het menu knopje voor.
+* Op automatische modus gaat het niet door het dropdownmenu heen.
+* Bij het handmatig tabben met een screenreader wordt niet automatisch het menu afgesloten.
+* Bij het voorlezen van de boekenlijst wordt er nu voorgelezen: "uitleenpagina boek afbeelding", dit is nog onduidelijk.
+* Na het klikken op de infoknop stop het met automatisch voorlezen van de pagina. Je kan handmatig tabben op de links, maar de tekst wordt niet voorgelezen.
+
+**Keyboard test:**
+* Als je buiten het menu tabt, sluit het menu niet automatisch.
+* Je kan niet focussen op dark mode.
+* Als je uit het popupvenster gaat, begin je weer opnieuw bij de navigatie.
+
 ## Issues
 
 Ik heb een groot deel van de [issues](https://github.com/Annevd/all-human-accessible-website/issues?q=is%3Aissue+is%3Aclosed) geclosed met een comment erbij.
 
 ![Schermafbeelding 2023-10-19 142026](https://github.com/Annevd/all-human-accessible-website/assets/144004647/f1be2a9e-841d-464c-a872-c4bc696b7632)
+
 
