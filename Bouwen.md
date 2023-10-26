@@ -154,3 +154,6 @@ De belangrijkste CSS:
 }
 ```
 
+### 📆 26 oktober 2023
+
+Door middel van ```position: fixed;``` op de ```<nav>``` staat de navigatie en het menu nu altijd vast op de pagina zodat als je scrollt, je nog steeds snel naar het menu kan gaan zonder naar boven te hoeven scrollen.
