@@ -35,6 +35,12 @@ Na het maken van een nieuwe navigatie ben ik weer opnieuw toegankelijkheidstests
 * Je kan niet focussen op dark mode.
 * Als je uit het popupvenster gaat, begin je weer opnieuw bij de navigatie.
 
+### 🗓️ 26 oktober 2023
+
+> * Op automatische modus leest het niet het menu knopje voor.
+
+Opgelost door ```aria-label="navigation"``` Op de button te zetten.
+
 ## Issues
 
 Ik heb een groot deel van de [issues](https://github.com/Annevd/all-human-accessible-website/issues?q=is%3Aissue+is%3Aclosed) geclosed met een comment erbij.
