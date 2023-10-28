@@ -157,3 +157,7 @@ De belangrijkste CSS:
 ### 📆 26 oktober 2023
 
 Door middel van ```position: fixed;``` op de ```<nav>``` staat de navigatie en het menu nu altijd vast op de pagina zodat als je scrollt, je nog steeds snel naar het menu kan gaan zonder naar boven te hoeven scrollen.
+
+### 📆 28 oktober 2023
+
+Ik wilde graag dat het dropdownmenu zo hoog was als mijn scherm dus had ik ```height: 100vh;``` gebruikt. Omdat ik geen rekening had gehouden met de navigatiebar was 100vh nog hoger dan mijn scherm. Dit heb ik opgelost door de hoogte van mijn navigatiebar van de 100vh af te halen d.m.v ```height: calc(100vh - 4rem);```. Nu is het menu mooi net zo hoog als het scherm en kan je door ```overflow: scroll;``` scrollen als er te weinig ruimte is.
