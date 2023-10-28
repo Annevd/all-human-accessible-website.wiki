@@ -25,21 +25,40 @@ Na het maken van een nieuwe navigatie ben ik weer opnieuw toegankelijkheidstests
 
 **Screenreader test:**
 * Op automatische modus leest het niet het menu knopje voor.
-* Op automatische modus gaat het niet door het dropdownmenu heen.
+* Op automatische modus gaat het niet automatisch door het dropdownmenu heen.
 * Bij het handmatig tabben met een screenreader wordt niet automatisch het menu afgesloten.
-* Bij het voorlezen van de boekenlijst wordt er nu voorgelezen: "uitleenpagina boek afbeelding", dit is nog onduidelijk.
+* Bij het voorlezen van de boekenlijst wordt er nu voorgelezen: "uitleenpagina, afbeelding", dit is nog onduidelijk.
 * Na het klikken op de infoknop stop het met automatisch voorlezen van de pagina. Je kan handmatig tabben op de links, maar de tekst wordt niet voorgelezen.
 
 **Keyboard test:**
 * Als je buiten het menu tabt, sluit het menu niet automatisch.
 * Je kan niet focussen op dark mode.
 * Als je uit het popupvenster gaat, begin je weer opnieuw bij de navigatie.
+* Je kan niet automatisch door het dropwdownmenu heen, je moet er eerst op klikken.
 
 ### 🗓️ 26 oktober 2023
 
 > * Op automatische modus leest het niet het menu knopje voor.
 
 Opgelost door ```aria-label="navigation"``` Op de button te zetten.
+
+### 🗓️ 28 oktober 2023
+
+
+> * Als je op de zoekbalk binnen het menu klikt, sluit het menu. Hetzelfde voor de dark mode knop.
+
+Opgelost met JavaScript: 
+```JavaScript
+document.getElementById("myDropdown").addEventListener("click",
+function(e) {
+e.stopPropagation();
+});
+```
+
+
+> * Je kan niet focussen op dark mode.
+
+Opgelost door het ```<p>``` element met de switch te veranderen naar een ```<input>``` element met ```type="checkbox"```. Als je deze nu focust en op spatie drukt, veranderd hij naar dark mode.
 
 ## Issues
 
