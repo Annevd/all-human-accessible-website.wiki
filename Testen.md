@@ -29,6 +29,7 @@ Na het maken van een nieuwe navigatie ben ik weer opnieuw toegankelijkheidstests
 * Bij het handmatig tabben met een screenreader wordt niet automatisch het menu afgesloten.
 * Bij het voorlezen van de boekenlijst wordt er nu voorgelezen: "uitleenpagina, afbeelding", dit is nog onduidelijk.
 * Na het klikken op de infoknop stop het met automatisch voorlezen van de pagina. Je kan handmatig tabben op de links, maar de tekst wordt niet voorgelezen.
+* Bij de knop om het popupvenster te sluiten las het "close, maal" voor, omdat voor het kruisje een &times; wordt gebruikt.
 
 **Keyboard test:**
 * Als je buiten het menu tabt, sluit het menu niet automatisch.
@@ -59,6 +60,11 @@ e.stopPropagation();
 > * Je kan niet focussen op dark mode.
 
 Opgelost door het ```<p>``` element met de switch te veranderen naar een ```<input>``` element met ```type="checkbox"```. Als je deze nu focust en op spatie drukt, veranderd hij naar dark mode.
+
+
+> * Bij de knop om het popupvenster te sluiten las het "close, maal" voor, omdat voor het kruisje een &times; wordt gebruikt.
+
+Opgelost door ```aria-hidden: true;``` bij het element te zetten. Het leest nu alleen "close".
 
 ## Issues
 
